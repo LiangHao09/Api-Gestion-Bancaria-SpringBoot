@@ -1,4 +1,4 @@
-# API Banco - Adaptación del Curso ONE Alura
+# API Banco 
 
 ## Descripción
 API REST para gestionar clientes, cuentas y transacciones bancarias. Basado en Spring Boot y JPA.
